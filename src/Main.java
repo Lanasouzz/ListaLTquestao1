@@ -1,17 +1,4 @@
-class SaldoInsuficienteException extends Exception {
-    public SaldoInsuficienteException(String mensagem) {
-        super(mensagem);
-    }
-}
-
-class FaltaDeCedulasException extends Exception {
-    public FaltaDeCedulasException(String mensagem) {
-        super(mensagem);
-    }
-}
-
 public class Main {
-
     public static void realizarSaque(double saldo, double valorSaque, int notasDe10) throws SaldoInsuficienteException {
 
         if (saldo < valorSaque) {
